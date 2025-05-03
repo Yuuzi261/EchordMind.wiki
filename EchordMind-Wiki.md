@@ -1,4 +1,4 @@
-# EchordMind Wiki
+# Home
 
 Welcome to the EchordMind Wiki! This document provides a comprehensive guide to the project, expanding beyond the README to offer detailed insights into its purpose, setup, architecture, usage, and contribution guidelines.
 
