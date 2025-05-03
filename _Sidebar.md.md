@@ -1,3 +1,7 @@
 * [[Home]]
 * [[Installation and Setup Guide]]
 * [[Code Architecture Explanation]]
+* [[Usage Guide and Examples]]
+* [[FAQ and Troubleshooting]]
+* [[Contribution Details]]
+* [[Project Background Information]]
