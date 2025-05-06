@@ -42,7 +42,7 @@ EchordMind’s architecture is modular and designed for scalability, separating 
 - **Purpose**: Centralizes configuration loading from YAML files into an `AppConfig` object.
 - **Key Features**:
   - Loads settings with defaults for:
-    - Base settings (e.g., `lang`).
+    - Base settings (e.g., `model_default_temperature`).
     - Personality (e.g., `system_prompt`).
     - Exception messages (e.g., `no_response_exception`).
     - Role settings (e.g., `user_role`).
