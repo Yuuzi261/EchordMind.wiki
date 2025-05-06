@@ -57,7 +57,7 @@
 
 ### Configuration Details
 
-- **`base_setting.yaml`**: General settings (e.g., `lang`, `enable_timestamp_prompt`).
+- **`base_setting.yaml`**: General settings (e.g., `model_default_temperature`, `enable_timestamp_prompt`).
 - **`exception_message.yaml`**: Custom error messages for various scenarios.
 - **`personality.yaml`**: Defines the bot’s personality via `system_prompt` and summarization settings.
 - **`role_settings.yaml`**: Specifies roles (e.g., `user`, `model`) for conversation tracking.
