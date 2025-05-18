@@ -36,8 +36,11 @@
    ```env
    USER_ID=your_discord_user_id  # temporary, for testing
    LOG_LEVEL=INFO                # set DEBUG for more information
+   LANG=en-us                    # now support en-us, zh-tw
+   VECTOR_DB_PATH=data/
    DISCORD_BOT_TOKEN=your_discord_bot_token_here
    GEMINI_API_KEY=your_gemini_api_key_here
+   GROK_API_KEY=your_grok_api_key_here
    ```
 
 5. **Configure YAML Files**
